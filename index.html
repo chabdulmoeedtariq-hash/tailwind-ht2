@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css">
+  <title>Tailwind v4 Setup</title>
+  <link rel="stylesheet" href="index.css"> 
+</head>
+
+<body>
+  <header class=" bg-pink-300 text-center p-6 max-[620px]:p-3">
+    <h1 class="text-3xl font-bold text-gray-800">Product Showcase</h1>
+    <p class="text-gray-800 p-6 sm:text-2xl max-[620px]:p-3">Explore our range of amazing products that are perfect for every occasion.</p>
+  </header>
+ <nav class="hidden min-[620px]:flex bg-gray-800 p-4 text-white justify-center items-center">
+    <ul class="flex space-x-8">
+      <li><a href="#" class=" hover:text-blue-600">Electronics</a></li>
+      <li><a href="#" class=" hover:text-blue-600">Fashion</a></li>
+      <li><a href="#" class=" hover:text-blue-600">Home Appliances</a></li>
+      <li><a href="#" class=" hover:text-blue-600">Contact Us</a></li>
+    </ul>
+  </nav>
+  <section class="max-w-6xl mx-auto my-10 bg-gray-100 rounded-xl shadow-lg p-6">
+
+    <h1 class="text-2xl font-bold text-gray-800 text-center p-4">Electronics</h1>
+
+    <hr class="border-red-400 border-t-3" pb-4>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./phone.jpg" alt="Smartphone XYZ" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Smartphone XYZ</h1>
+      <p class="text-gray-600 p-2">High-end smartphone with amazing features and a sleek design.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$699</span>
+    </div>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./laptop.jpg" alt="Laptop ABC" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Laptop ABC</h1>
+      <p class="text-gray-600 p-2">Fast,efficient and lightweight laptop for work and play.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$1299</span>
+    </div>
+
+    <h1 class="text-2xl font-bold text-gray-800 text-center p-4">Fashion</h1>
+
+    <hr class="border-red-400 border-t-3" pb-4>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./jacket.jpg" alt="Jacket GHI" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Leather jacket</h1>
+      <p class="text-gray-600 p-2">Stylish leather jacket for men,perfect for winter.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$199</span>
+    </div>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./woolen.jpg" alt="Woolen Sweater" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Woolen Sweater</h1>
+      <p class="text-gray-600 p-2">Cozy and warm woolen sweater for cold weather.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$59</span>
+    </div>
+
+    <h1 class="text-2xl font-bold text-gray-800 text-center p-4">Home Appliances</h1>
+
+    <hr class="border-red-400 border-t-3" pb-4>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./coffee.jpg" alt="Coffee Maker" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Coffee Maker</h1>
+      <p class="text-gray-600 p-2">Automatic coffee maker for the perfect cup every time.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$89</span>
+    </div>
+
+    <div class=" border border-gray-300 rounded-2xl flex flex-col justify-center items-center p-6 mt-4 bg-white">
+      <img src="./blender.jpg" alt="Blender" class="w-100 h-50 rounded-lg shadow-md mb-4">
+      <h1 class="text-xl font-semibold text-gray-800">Blender</h1>
+      <p class="text-gray-600 p-2">High-performance blender for smoothies and more.</p>
+      <hr class="border-red-400 w-full border-t-3">
+      <span class="text-red-800 font-bold text-lg mt-2">$45</span>
+    </div>
+
+  </section>
+  <hr class="border-red-400 w-full border-t-3">
+  <footer class="bg-gray-800 text-white text-center p-4">
+    <p>&copy; 2025 Product Showcase. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
